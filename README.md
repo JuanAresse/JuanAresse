@@ -16,6 +16,10 @@ I'm interested in turning concrete needs into solutions that can be tested and m
 
 ## Software projects
 
+### [Santa Fe Regulatory RAG](https://github.com/JuanAresse/rag-sin)
+
+A Spanish-language RAG assistant over 61 official Santa Fe public-regulation PDFs (1,502 pages, 4,961 passages), built with Python, FastAPI, Qdrant, an explicit query pipeline, local MiniLM embeddings and DeepSeek Flash. It combines hybrid lexical/dense retrieval, structured filters, reranking and multi-stage evidence selection, validates every citation against the physical corpus record, returns supported partial answers or abstentions when evidence is missing, and ships with a local Docker Compose stack, CI and reproducible evaluations over open benchmarks.
+
 ### [SUC — Unified Query System](https://github.com/JuanAresse/suc)
 
 An individual thesis project built with Python, FastAPI, and SQLite to integrate social services data from multiple sources, validate imports, and provide traceable queries and reports.

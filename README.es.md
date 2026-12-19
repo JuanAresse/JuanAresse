@@ -16,6 +16,10 @@ Me interesa transformar una necesidad concreta en una solución que pueda probar
 
 ## Proyectos de software
 
+### [RAG de normativa de Santa Fe](https://github.com/JuanAresse/rag-sin)
+
+Asistente RAG en español sobre 61 PDF oficiales de normativa pública de Santa Fe (1.502 páginas y 4.961 pasajes), construido con Python, FastAPI, Qdrant, un pipeline explícito de consultas, embeddings locales MiniLM y DeepSeek Flash. Combina recuperación híbrida léxica/densa, filtros estructurados, reranking y selección multietapa de evidencia, valida cada cita contra el registro físico del corpus, devuelve respuestas parciales o abstenciones respaldadas cuando falta evidencia y se entrega con un stack local de Docker Compose, CI y evaluaciones reproducibles sobre bancos abiertos.
+
 ### [SUC — Sistema Unificado de Consultas](https://github.com/JuanAresse/suc)
 
 Tesis individual desarrollada con Python, FastAPI y SQLite para integrar información social de múltiples fuentes, validar importaciones y generar consultas y reportes trazables.
